@@ -1,0 +1,30 @@
+{
+  "name": "demo-sst",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "sst dev",
+    "build": "sst build",
+    "deploy": "sst deploy",
+    "remove": "sst remove",
+    "console": "sst console",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/aws-lambda": "^8.10.160",
+    "@types/pg": "^8.16.0",
+    "aws-cdk-lib": "^2.236.0",
+    "constructs": "^10.4.5",
+    "pg": "^8.17.2",
+    "sst": "^3.17.38"
+  },
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
